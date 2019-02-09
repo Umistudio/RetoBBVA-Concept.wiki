@@ -1,1 +1,1 @@
-![](https://github.com/Umistudio/RetoBBVA-Concept/tree/master/Documentacion/)
+![](https://github.com/Umistudio/RetoBBVA-Concept/blob/master/Documentacion/Flujo%20de%20Dialogo.jpg)
