@@ -34,3 +34,9 @@ Precondición  | Datos o Wiffi y Smartphone
 El usuario debe haber iniciado sesión | Sistema.
 ------ | -------
 El usuario selecciona mediante dialogo con el IA VUI el servicio,valor y medio de pago para el servico | El IA VUI filtra el listado mostrando los resultados correspondientes con la busqueda.Luego procede a las validaciones del monto,medio de pago , autenticación y confirmación del pago.
+
+![caso1](https://github.com/Umistudio/RetoBBVA-Concept/blob/master/Documentacion/Casouso1.jpg)
+
+![caso1](https://github.com/Umistudio/RetoBBVA-Concept/blob/master/Documentacion/CasoUso2.jpg)
+
+![caso1](https://github.com/Umistudio/RetoBBVA-Concept/blob/master/Documentacion/CasoUso3.png)
